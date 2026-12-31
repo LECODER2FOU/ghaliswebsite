@@ -11,11 +11,22 @@ window.SITE = {
     { src: "", alt: "" }
   ],
 
-  /* Each project becomes a stamp. While the list is empty, four
-     "Coming soon" stamps are shown. image is optional.
+  /* Each project becomes a stamp, in this order. An empty {} shows a
+     "Coming soon" stamp. image is optional: without it, the stamp keeps
+     the illustration of its place in the list.
      { title: "Name", text: "One sentence.", tags: "Python, PyTorch",
        link: "https://github.com/...", image: "projects/name.jpg" } */
-  projects: [],
+  projects: [
+    {},
+    {
+      title: "InsolentNet",
+      text: "My own neural network library, backpropagation included. 97.7% test accuracy on MNIST.",
+      tags: "Python, NumPy",
+      link: "https://github.com/LECODER2FOU/InsolentNet"
+    },
+    {},
+    {}
+  ],
 
   links: [
     { name: "LinkedIn", url: "https://www.linkedin.com/in/ghalitahri" },
